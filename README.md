@@ -43,3 +43,6 @@ class Codechef
         return result;
     }
 }
+
+
+2n-1 row 2n sq -2n +1
